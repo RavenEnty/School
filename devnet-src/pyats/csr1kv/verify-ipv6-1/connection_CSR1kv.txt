@@ -1,0 +1,11 @@
+
+2025-12-03 18:52:57,231: %UNICON-INFO: +++ CSR1kv logfile verify-ipv6-1/connection_CSR1kv.txt +++
+
+2025-12-03 18:52:57,231: %UNICON-INFO: +++ Unicon plugin iosxe (unicon.plugins.iosxe) +++
+Unsupported KEX algorithm "diffie-hellman-group14-shal"
+
+2025-12-03 18:52:57,250: %UNICON-INFO: +++ connection to spawn: ssh -l cisco -o KexAlgorithms=diffie-hellman-group14-shal 192.168.56.101, id: 139809279850048 +++
+
+2025-12-03 18:52:57,251: %UNICON-INFO: connection to CSR1kv
+
+command-line line 0: Bad SSH2 KexAlgorithms 'diffie-hellman-group14-shal'.

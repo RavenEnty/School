@@ -1,0 +1,55 @@
+
+2025-12-03 18:53:54,198: %UNICON-INFO: +++ CSR1kv logfile verify-ipv6-1D/connection_CSR1kv.txt +++
+
+2025-12-03 18:53:54,198: %UNICON-INFO: +++ Unicon plugin iosxe (unicon.plugins.iosxe) +++
+Unsupported KEX algorithm "diffie-hellman-group14-shal"
+command-line line 0: Bad SSH2 KexAlgorithms 'diffie-hellman-group14-shal'.
+
+
+2025-12-03 18:53:54,225: %UNICON-INFO: +++ connection to spawn: ssh -l cisco -o KexAlgorithms=diffie-hellman-group14-shal 192.168.56.101, id: 140285765793296 +++
+
+2025-12-03 18:53:54,225: %UNICON-INFO: connection to CSR1kv
+
+2025-12-03 18:56:23,647: %UNICON-INFO: +++ CSR1kv logfile verify-ipv6-1D/connection_CSR1kv.txt +++
+
+2025-12-03 18:56:23,647: %UNICON-INFO: +++ Unicon plugin iosxe (unicon.plugins.iosxe) +++
+Unsupported KEX algorithm "diffie-hellman-group14-shal"
+command-line line 0: Bad SSH2 KexAlgorithms 'diffie-hellman-group14-shal'.
+
+
+2025-12-03 18:56:23,662: %UNICON-INFO: +++ connection to spawn: ssh -l cisco -o KexAlgorithms=diffie-hellman-group14-shal 192.168.56.101, id: 139901800580576 +++
+
+2025-12-03 18:56:23,663: %UNICON-INFO: connection to CSR1kv
+
+2025-12-03 19:04:05,081: %UNICON-INFO: +++ CSR1kv logfile verify-ipv6-1D/connection_CSR1kv.txt +++
+
+2025-12-03 19:04:05,082: %UNICON-INFO: +++ Unicon plugin iosxe (unicon.plugins.iosxe) +++
+Unsupported KEX algorithm "diffie-hellman-group14-shal"
+command-line line 0: Bad SSH2 KexAlgorithms 'diffie-hellman-group14-shal'.
+
+
+2025-12-03 19:04:05,099: %UNICON-INFO: +++ connection to spawn: ssh -l cisco -o KexAlgorithms=diffie-hellman-group14-shal 192.168.56.101, id: 139723481495056 +++
+
+2025-12-03 19:04:05,100: %UNICON-INFO: connection to CSR1kv
+
+2025-12-03 19:06:29,847: %UNICON-INFO: +++ CSR1kv logfile verify-ipv6-1D/connection_CSR1kv.txt +++
+
+2025-12-03 19:06:29,847: %UNICON-INFO: +++ Unicon plugin iosxe (unicon.plugins.iosxe) +++
+Unsupported KEX algorithm "diffie-hellman-group\033[A\033[B"
+command-line line 0: Bad SSH2 KexAlgorithms 'diffie-hellman-group\033[A\033[B'.
+
+
+2025-12-03 19:06:29,858: %UNICON-INFO: +++ connection to spawn: ssh -l cisco -o KexAlgorithms=diffie-hellman-group[A[B 192.168.56.101, id: 140676847650272 +++
+
+2025-12-03 19:06:29,858: %UNICON-INFO: connection to CSR1kv
+
+2025-12-03 19:07:03,029: %UNICON-INFO: +++ CSR1kv logfile verify-ipv6-1D/connection_CSR1kv.txt +++
+
+2025-12-03 19:07:03,029: %UNICON-INFO: +++ Unicon plugin iosxe (unicon.plugins.iosxe) +++
+Unsupported KEX algorithm "diffie-hellman-group\033[A\033[B"
+command-line line 0: Bad SSH2 KexAlgorithms 'diffie-hellman-group\033[A\033[B'.
+
+
+2025-12-03 19:07:03,041: %UNICON-INFO: +++ connection to spawn: ssh -l cisco -o KexAlgorithms=diffie-hellman-group[A[B 192.168.56.101, id: 140302327056032 +++
+
+2025-12-03 19:07:03,041: %UNICON-INFO: connection to CSR1kv
